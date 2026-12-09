@@ -4,7 +4,7 @@ const Anthropic = require("@anthropic-ai/sdk");
 
 const app = express();
 const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
-const MODEL = process.env.MODEL || "claude-sonnet-5-5";
+const MODEL = process.env.MODEL || "claude-haiku-5-5";
 const SYSTEM = process.env.SYSTEM_PROMPT || "You are Lumen, a helpful and concise AI assistant.";
 
 app.use(express.json({ limit: "1mb" }));
